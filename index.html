@@ -3,123 +3,151 @@
 <html lang="ky">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Азат & Салтанат — Тойго чакыруу</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Азат & Салтанат — Үйлөнүү тою</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f8f2e8;color:#68513c;font-family:Georgia,serif;text-align:center}
-section{padding:65px 20px;min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
-h1{font-size:clamp(38px,9vw,65px);color:#a47c42;font-weight:normal;margin:15px}
-h2{font-size:30px;color:#a47c42;font-weight:normal}
-p{font-size:18px;line-height:1.8;max-width:600px}
-.gold{color:#b18a4c}
-.frame{border:2px solid #c4a36b;outline:1px solid #c4a36b;outline-offset:7px;padding:22px;margin:15px;width:min(92%,550px);background:#fffaf2}
-.photo{width:100%;max-width:520px;border:5px solid #d5bd91;box-shadow:0 10px 35px #8c704333}
-button{background:#b18a4c;color:white;border:0;padding:14px 28px;font-size:16px;border-radius:30px}
-.hero{background:linear-gradient(#30251b55,#30251b66),url('assets/1000159028.jpg') center/cover;color:white;min-height:100vh}
-.hero h1,.hero p{color:#fff8e9;text-shadow:0 2px 8px #332}
-.hero .frame{background:#fff8eddd}
-.door{animation:fade 3s ease both}
-@keyframes fade{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
-.reveal{animation:up 1.5s ease both}
-@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
-.boxphoto{width:230px;animation:float 4s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-.card{background:#fffaf1;border:1px solid #c4a36b;padding:25px;margin:15px auto;max-width:500px;box-shadow:0 8px 25px #7a603322}
-.date{font-size:27px;color:#a47c42}
-footer{padding:30px;background:#e9dfcf}
+body{margin:0;background:#f8f1e8;color:#705b48;font-family:'Cormorant Garamond',serif;text-align:center}
+section{padding:55px 18px}
+h2{font-family:'Playfair Display',serif;color:#a27e50;font-weight:400;font-size:30px}
+.script{font-family:'Great Vibes',cursive;color:#a47d4b;font-size:55px}
+.small{letter-spacing:4px;color:#a1845c;font-size:13px}
+button{background:linear-gradient(120deg,#d6bc8f,#a9804e);color:white;border:1px solid #b18d5b;padding:14px 28px;font-size:17px;letter-spacing:2px}
+#doors{height:100vh;min-height:600px;padding:0;background:#e9dfd2;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.door-title{position:absolute;z-index:1}
+.door-title .script{font-size:65px}
+.door{position:absolute;top:0;width:50%;height:100%;object-fit:cover;z-index:2;transition:transform 3s ease}
+.door.left{left:0;object-position:left}
+.door.right{right:0;object-position:right}
+#doors.open .left{transform:translateX(-100%)}
+#doors.open .right{transform:translateX(100%)}
+#box{display:none;min-height:100vh;background:linear-gradient(#f8f0e6,#e9dfd2);align-items:center;justify-content:center;flex-direction:column}
+#box img{width:min(85%,380px);max-height:55vh;object-fit:contain}
+#invite{display:none;min-height:100vh;align-items:center;justify-content:center;background:#f7f0e5}
+.paper{width:min(94%,650px);padding:35px 22px;background:#fffdf8;border:1px solid #c2a06b;outline:4px double #c2a06b;outline-offset:5px}
+.names{font-family:'Great Vibes',cursive;color:#a47c4a;font-size:clamp(48px,12vw,76px);margin:18px 0}
+p{font-size:22px;line-height:1.55}
+.goldline{height:1px;width:100px;background:#c5a16a;margin:22px auto}
+.date{font-family:'Playfair Display',serif;font-size:29px;color:#a17b4b}
+.photo{width:min(90%,470px);max-height:580px;object-fit:cover;margin:20px auto;border:7px solid #fffdf8;outline:1px solid #c3a06a;box-shadow:0 10px 25px #80684b30}
+.card{max-width:550px;margin:20px auto;padding:25px;background:#fffaf3;border:1px solid #c5a16a}
+#countdown{font-family:'Playfair Display',serif;font-size:23px;color:#a17d50}
+.mother{background:#eee3d6}
+footer{background:#e6d9c9;padding:30px}
 </style>
 </head>
 <body>
 
 <audio id="music" loop>
-<source src="assets/music.mp3" type="audio/mpeg">
+<source src="5715611551_1_tiktok_68d02d74a697e7_27318227.mp3" type="audio/mpeg">
 </audio>
 
-<section class="hero door">
-<div class="frame">
-<p>♡ Сүйүү менен башталган жаңы өмүргө ♡</p>
-<h1>Азат & Салтанат</h1>
-<p>Тойго чакыруу</p>
-<p>15 Июнь 2027-жыл</p>
+<section id="doors">
+<div class="door-title">
+<div class="small">ҮЙЛӨНҮҮ ТОЮНА ЧАКЫРУУ</div>
+<div class="script">Азат & Салтанат</div>
+<p>15 июнь 2027</p>
+<button id="start">ЭШИКТИ АЧУУ</button>
 </div>
-<p>Биздин кубанычыбызга ортоктош болуңуздар</p>
+<img class="door left" src="assets/1000159028.jpg" alt="Салтанаттуу эшик">
+<img class="door right" src="assets/1000159028.jpg" alt="Салтанаттуу эшик">
 </section>
 
-<section class="reveal">
-<p class="gold">♡ Урматтуу жакындарыбыз жана кадырлуу конокторубуз! ♡</p>
-<h2>Сиздерди күтөбүз!</h2>
-<div class="frame">
+<section id="box">
+<div class="script">Сиз үчүн өзгөчө чакыруу</div>
+<p class="small">СҮЙҮҮ МЕНЕН ДАЯРДАЛДЫ</p>
+<img src="assets/1000159039.jpg" alt="Чакыруу кутусу">
+<button id="open">ЧАКЫРУУНУ АЧУУ</button>
+</section>
+
+<section id="invite">
+<div class="paper">
+<div class="small">УРМАТТУУ ЖАКЫНДАРЫБЫЗ!</div>
+<div class="names">Азат & Салтанат</div>
+<div class="goldline"></div>
 <p>Сиздерди жашообуздагы эң маанилүү жана кубанычтуу күнүбүздүн күбөсү болуп, тоюбуздун төрүн көркүнө чыгарууга чакырабыз!</p>
-</div>
-</section>
-
-<section>
-<h2>Сүйүүбүздүн башаты</h2>
-<img class="photo" src="assets/1000161134.jpg" alt="Үйлөнүү шакеги">
-<p>Эки жүрөк, бир тагдыр, бир өмүр...</p>
-</section>
-
-<section>
-<h2>Ак тилектер менен</h2>
-<img class="boxphoto" src="assets/1000159039.jpg" alt="Кооз чакыруу кутучасы">
-<p>Сиздер үчүн өзгөчө даярдалган чакыруу</p>
-<div class="card">
-<h2>Тойго чакыруу</h2>
-<p>Азат & Салтанат</p>
-<p class="date">15.06.2027</p>
+<div class="goldline"></div>
+<div class="date">15 ИЮНЬ 2027</div>
 <p>Саат 16:00</p>
+<p class="small">БАКТЫБЫЗГА ОРТОКТОШУҢУЗ!</p>
 </div>
 </section>
 
 <section>
-<h2>Биздин бактылуу көз ирмемдер</h2>
+<h2>Биздин сүйүү баяныбыз</h2>
+<div class="script">Эки жүрөк — бир тагдыр</div>
+<img class="photo" src="assets/1000161134.jpg" alt="Жүрөктөр жана шакек">
+<img class="photo" src="assets/1000161132.jpg" alt="Жубайлар">
 <img class="photo" src="assets/1000161133.jpg" alt="Азат жана Салтанат">
-<img class="photo" src="assets/1000161132.jpg" alt="Жаш жубайлар">
 </section>
 
 <section>
-<h2>Тойдун күнү</h2>
-<div class="frame">
-<p class="date">15 ИЮНЬ 2027</p>
-<p>Шейшемби</p>
-<p>Саат 16:00</p>
-</div>
 <h2>Той өтүүчү жай</h2>
-<p>Ресторан «Улуу Тоо»</p>
-<p>Бишкек шаары, 3-кичи район, 29-үй</p>
-<a href="https://www.google.com/maps/search/?api=1&query=Ресторан+Улуу+Тоо+Бишкек+3+микрорайон+29">
-<button>Картадан көрүү</button>
-</a>
-</section>
-
-<section>
-<h2>Апамдын жүрөк сөзү</h2>
-<div class="frame">
-<p>Уулум, кулунум, бүгүн сен дагы эр азамат болуп, өз үй-бүлөңдүн босогосун аттап жатасың. Бактылуу бол, балам! Салтанат экөөңөрдүн сүйүүңөр бекем, өмүрүңөр берекелүү болсун. Ак жол, балдарым!</p>
-<p class="gold">Мээрим менен, апаң Замира ❤️</p>
+<div class="card">
+<div class="script">«Улуу Тоо»</div>
+<p>Ресторан</p>
+<p>Бишкек шаары</p>
+<p>3-кичи район, 29-үй</p>
+<div class="goldline"></div>
+<p>15.06.2027 | 16:00</p>
 </div>
+<img class="photo" src="assets/1000159605.jpg" alt="Той залы">
+</section>
+
+<section class="mother">
+<h2>Апасынын жүрөк сөзү</h2>
+<p>Уулум, кулунум, бүгүн сен дагы эр азамат болуп, өз үй-бүлөңдүн босогосун аттап жатасың. Бактылуу бол, балам! Салтанат экөөңөрдүн сүйүүңөр бекем, өмүрүңөр берекелүү болсун. Ак жол, балдарым!</p>
+<div class="script">Мээрим менен, апаң Замира ❤️</div>
 </section>
 
 <section>
-<h1>Азат & Салтанат</h1>
-<p>Сиздерди сүйүү жана урматтоо менен күтөбүз!</p>
-<p class="gold">15.06.2027 • 16:00</p>
+<h2>Тойго чейин калган убакыт</h2>
+<div id="countdown">Күтүп туруңуз...</div>
+<p>Бул кубанычтуу күндү сиздер менен бирге өткөрүүнү күтөбүз!</p>
+<div class="script">Азат & Салтанат</div>
 </section>
 
-<footer>♡ Биздин кубанычыбызга ортоктош болгонуңуздар үчүн рахмат! ♡</footer>
+<footer>
+<div class="script">Сүйүү менен!</div>
+<p>15.06.2027</p>
+</footer>
 
 <script>
-let started=false;
-function startMusic(){
-if(started)return;
-started=true;
-const m=document.getElementById('music');
-m.volume=0.65;
-m.play().catch(()=>{started=false});
+const doors=document.getElementById('doors');
+const box=document.getElementById('box');
+const invite=document.getElementById('invite');
+const music=document.getElementById('music');
+
+document.getElementById('start').onclick=()=>{
+ music.play().catch(()=>{});
+ doors.classList.add('open');
+ setTimeout(()=>{
+  doors.style.display='none';
+  box.style.display='flex';
+  window.scrollTo(0,0);
+ },3000);
+};
+
+document.getElementById('open').onclick=()=>{
+ box.style.display='none';
+ invite.style.display='flex';
+ window.scrollTo(0,0);
+};
+
+function countdown(){
+ const target=new Date('2027-06-15T16:00:00+06:00').getTime();
+ const diff=target-Date.now();
+ const el=document.getElementById('countdown');
+ if(diff<=0){el.textContent='Бүгүн биздин өзгөчө күнүбүз!';return;}
+ const d=Math.floor(diff/86400000);
+ const h=Math.floor(diff/3600000)%24;
+ const m=Math.floor(diff/60000)%60;
+ const s=Math.floor(diff/1000)%60;
+ el.textContent=d+' күн '+h+' саат '+m+' мүнөт '+s+' секунд';
 }
-document.addEventListener('click',startMusic,{once:true});
-document.addEventListener('touchstart',startMusic,{once:true});
+countdown();
+setInterval(countdown,1000);
 </script>
 </body>
 </html>
